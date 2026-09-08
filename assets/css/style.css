@@ -1,0 +1,331 @@
+/* ==========================================================================
+   Minimalist Academic Style (Jon Barron Style)
+   ========================================================================== */
+
+/* Color Palette */
+:root {
+    --text-primary: #1a1a1a;
+    --text-secondary: #555555;
+    --bg-color: #ffffff;
+    --link-color: #1a0dab;
+    --link-hover: #d14836;
+    --border-color: #e5e5e5;
+    --max-width: 840px;
+    
+    /* Using system fonts for that clean, classic look */
+    --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-primary: #f0f0f0;
+        --text-secondary: #aaaaaa;
+        --bg-color: #1a1a1a;
+        --link-color: #8ab4f8;
+        --link-hover: #f28b82;
+        --border-color: #333333;
+    }
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-primary);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--link-hover);
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin: 2rem 0 1rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.25rem;
+}
+
+h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   Layout
+   ========================================================================== */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+/* ==========================================================================
+   Header / Nav
+   ========================================================================== */
+.navbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 3rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--link-color);
+    border-bottom-color: var(--link-color);
+}
+
+/* ==========================================================================
+   Tab Content Animations
+   ========================================================================== */
+main > section {
+    display: none; /* Hidden by JS initially */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+main > section.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================================================
+   Profile Section
+   ========================================================================== */
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+@media (min-width: 600px) {
+    .profile-section {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+.profile-info {
+    flex: 1;
+}
+
+.profile-title {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.profile-pic-container {
+    flex-shrink: 0;
+    width: 150px;
+}
+
+.profile-pic {
+    width: 100%;
+    border-radius: 50%;
+    display: block;
+}
+
+@media (min-width: 600px) {
+    .profile-pic-container {
+        width: 180px;
+        margin-left: 2rem;
+    }
+}
+
+/* ==========================================================================
+   Contact Links
+   ========================================================================== */
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.contact-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.contact-links a:hover {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+.contact-links i {
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   Lists (Publications, Projects, Education)
+   ========================================================================== */
+.item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.item:hover {
+    background-color: #f8f9fa;
+    border-color: var(--border-color);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+@media (prefers-color-scheme: dark) {
+    .item:hover {
+        background-color: #242424;
+    }
+}
+
+@media (min-width: 600px) {
+    .item {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+    
+    /* For standard publication/project format: Date/Thumbnail on left, content on right */
+    .item-meta {
+        width: 120px;
+        flex-shrink: 0;
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        padding-top: 0.15rem;
+    }
+    
+    .item-content {
+        flex: 1;
+    }
+}
+
+.item-title {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.item-subtitle {
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+}
+
+.item-desc {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+}
+
+.item-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+}
+
+.item-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background-color: #f8f9fa;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.item-links a:hover {
+    text-decoration: none;
+    color: var(--link-hover);
+    border-color: var(--link-hover);
+    background-color: transparent;
+}
+
+@media (prefers-color-scheme: dark) {
+    .item-links a {
+        background-color: #2d2d2d;
+    }
+}
+
+/* ==========================================================================
+   Skills
+   ========================================================================== */
+.skills-list {
+    line-height: 1.8;
+}
+
+.skill-cat {
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.footer {
+    margin-top: 4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
+    text-align: right;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}

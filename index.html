@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tran Thi Cam Tu - AI Researcher</title>
+    <title>Tran Thi Cam Tu - Medical Image Analysis</title>
     <!-- FontAwesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
@@ -27,25 +27,24 @@
         <section id="about" class="profile-section">
             <div class="profile-info">
                 <h1>Tran Thi Cam Tu</h1>
-                <p class="profile-title">AI Researcher</p>
+                <p class="profile-title">Undergraduate Researcher · Medical Image Analysis</p>
                 <p>
-                    I am currently a third-year Computer Science student at the University of Information Technology
-                    (UIT). With strong ambition, I am pursuing my interests in Machine Learning, Deep Learning, and
-                    emerging technologies. I am always eager to learn new things from the people I meet throughout my
-                    career journey!
+                    I am completing my B.Sc. in Computer Science at the University of Information Technology
+                    (UIT), VNU-HCM. I work on medical image analysis and am a member of the GenAI4E research
+                    group at AI VIETNAM.
                 </p>
                 <div class="contact-links">
                     <a href="mailto:camtutran2608@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-                    <a href="YOUR_GOOGLE_SCHOLAR_URL" target="_blank"><i class="fas fa-graduation-cap"></i> Google
-                        Scholar</a>
+                    <!-- Add once a Google Scholar profile exists:
+                    <a href="SCHOLAR_URL" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a> -->
                     <a href="https://github.com/TuTTC" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://byvn.net/yRce" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                    <!-- Update href with your actual CV pdf path when you have it -->
-                    <a href="#" target="_blank"><i class="fas fa-file-pdf"></i> CV</a>
+                    <a href="https://www.linkedin.com/in/TTCT" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <!-- Add once a CV PDF (without phone number) is uploaded to assets/pdf/:
+                    <a href="assets/pdf/TranThiCamTu_CV.pdf" target="_blank"><i class="fas fa-file-pdf"></i> CV</a> -->
                 </div>
             </div>
             <div class="profile-pic-container">
-                <img src="backup_old_cv/image/image2.png" alt="Tran Thi Cam Tu" class="profile-pic">
+                <img src="assets/img/profile.png" alt="Tran Thi Cam Tu" class="profile-pic">
             </div>
         </section>
 
@@ -54,20 +53,25 @@
             <h2>Education & Honors</h2>
             <div class="item-list">
                 <div class="item">
-                    <div class="item-meta">2023 - 2027</div>
+                    <div class="item-meta">2023 - 2026</div>
                     <div class="item-content">
                         <div class="item-title">B.Sc. in Computer Science</div>
                         <div class="item-subtitle">University of Information Technology (UIT), VNU-HCM</div>
-                        <div class="item-desc">GPA: 3.52/4.0</div>
+                        <div class="item-desc">GPA: 3.52/4.00 (8.64/10). Graduation: November 2026.</div>
                     </div>
                 </div>
 
                 <div class="item">
                     <div class="item-meta">Certifications</div>
                     <div class="item-content">
-                        <div class="item-title">All-in-one AI Vietnam Course</div>
-                        <div class="item-subtitle">AIO</div>
-                        <div class="item-desc">Completed Modules 1-9 covering comprehensive AI fundamentals.</div>
+                        <div class="item-desc">
+                            <ul>
+                                <li>AWS Certified Solutions Architect – Associate</li>
+                                <li>AWS Certified AI Practitioner</li>
+                                <li>AWS Certified Cloud Practitioner</li>
+                                <li>English: TOEIC 890</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
 
@@ -76,10 +80,11 @@
                     <div class="item-content">
                         <div class="item-desc">
                             <ul>
-                                <li>Finalist: AI Challenge HCMC 2025</li>
-                                <li>"Thanh nien tien tien lam theo loi Bac" Merit</li>
-                                <li>Excellent Volunteer Award - Green Summer Campaign 2024</li>
-                                <li>TOEIC 890</li>
+                                <li>Rank 22: ECCV 2026 AI City Challenge (Text-Based Person Anomaly Retrieval)</li>
+                                <li>Rank 8 of 66 (preliminary phase): ISBI 2026 RIVA Cervical Cytology Challenge</li>
+                                <li>Finalist: AI Challenge HCMC 2025 (Top 56 among 680+ teams)</li>
+                                <li>Outstanding Youth Award (“Thanh niên tiên tiến làm theo lời Bác”)</li>
+                                <li>Excellent Volunteer Award, Green Summer Campaign 2024</li>
                             </ul>
                         </div>
                     </div>
@@ -149,13 +154,35 @@
                 <div class="item">
                     <div class="item-meta">Medical AI</div>
                     <div class="item-content">
+                        <div class="item-title">Multi-Rater Medical Image Segmentation (ongoing)</div>
+                        <div class="item-desc">Independent project. Re-trained six published multi-rater methods and
+                            nnU-Net variants on one fixed split of MMIS-2024 (nasopharyngeal carcinoma, 4 raters) and
+                            analyzed which kinds of rater disagreement models can and cannot learn. Manuscript in
+                            preparation.</div>
+                        <div class="item-desc"><em>PyTorch, nnU-Net, FiLM</em></div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-meta">Medical AI</div>
+                    <div class="item-content">
+                        <div class="item-title">TopBrain 2026 Challenge (ongoing)</div>
+                        <div class="item-desc">Individual entry, with guidance from a mentor. Whole-brain vessel
+                            segmentation from CTA and MRA, comparing 2.5D and 3D pipelines through error analysis.</div>
+                        <div class="item-desc"><em>PyTorch, nnU-Net, MONAI</em></div>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="item-meta">Medical AI</div>
+                    <div class="item-content">
                         <div class="item-title">ISBI 2026: RIVA Cervical Cytology</div>
                         <div class="item-desc">Ranked 8/66 in Preliminary Phase. Developed an ensemble Object Detection
                             pipeline for detecting pre-cancerous cells in Pap smears. Optimized mAP@0.50:0.95 and
                             implemented a robust WBF strategy to fuse multi-model predictions.</div>
-                        <div class="item-desc"><em>YOLO, Swin Transformers, WBF</em></div>
+                        <div class="item-desc"><em>YOLO, Swin Transformer, Faster R-CNN, WBF</em></div>
                         <div class="item-links">
-                            <a href="https://github.com/TuTTC/RIVA-TRACK-A" target="_blank"><i
+                            <a href="https://github.com/TuTTC/riva-cervical-detection" target="_blank"><i
                                     class="fab fa-github"></i> Code</a>
                         </div>
                     </div>
@@ -164,13 +191,13 @@
                 <div class="item">
                     <div class="item-meta">NLP / LLMs</div>
                     <div class="item-content">
-                        <div class="item-title">DoRA vs. PiSSA for Legal SLM</div>
-                        <div class="item-desc">Engineered an end-to-end PEFT pipeline for Legal Small Language Models.
-                            Built an automated LLM-as-a-Judge framework to benchmark legal syllogisms. PiSSA-tuned model
-                            achieved 2.88/5.0 in logical structure.</div>
-                        <div class="item-desc"><em>Unsloth, LoRA/PiSSA, Qwen3-32B</em></div>
+                        <div class="item-title">LoRA vs. PiSSA for a Vietnamese Legal SLM</div>
+                        <div class="item-desc">Led a three-person team comparing LoRA, LoRA+ and PiSSA on Qwen3-4B
+                            (Unsloth, 4-bit), evaluated with LLM judges on 144 answers (average 2.98–3.06 out of 5; no
+                            significant difference between methods).</div>
+                        <div class="item-desc"><em>Unsloth, LoRA/LoRA+/PiSSA, Qwen3-4B</em></div>
                         <div class="item-links">
-                            <a href="https://github.com/TuTTC/CS431-DoRA-vs-PiSSA-LegalSLM" target="_blank"><i
+                            <a href="https://github.com/TuTTC/LoRA-vs-PiSSA-LegalSLM" target="_blank"><i
                                     class="fab fa-github"></i> Code</a>
                         </div>
                     </div>
@@ -180,10 +207,10 @@
                     <div class="item-meta">Multi-Agent System</div>
                     <div class="item-content">
                         <div class="item-title">HCMAI Challenge - LLandMark</div>
-                        <div class="item-desc">Finalist of AI Challenge HCMC. Contributed to ACR module by generating
-                            video-to-text descriptions and building agentic RAG pipelines. Findings Accepted by AAAI
-                            2026 Workshop on New Frontiers in IR.</div>
-                        <div class="item-desc"><em>Whisper, LlamaIndex, Multi-agent</em></div>
+                        <div class="item-desc">Contributed the speech-recognition component (Whisper ASR) of a
+                            multi-agent multimodal video retrieval system; co-authored the resulting AAAI 2026 workshop
+                            paper. Team result: finalist, Top 56 among 680+ teams.</div>
+                        <div class="item-desc"><em>Whisper, multi-agent retrieval</em></div>
                         <div class="item-links">
                             <a href="https://github.com/chisphung/AIOOIA__HCMAIChallenge_2025" target="_blank"><i
                                     class="fab fa-github"></i> Code</a>
@@ -191,46 +218,7 @@
                     </div>
                 </div>
 
-                <div class="item">
-                    <div class="item-meta">Medical AI</div>
-                    <div class="item-content">
-                        <div class="item-title">Brain Hemorrhage Segmentation</div>
-                        <div class="item-desc">Undergraduate Thesis. Developing a segmentation framework for 3D
-                            multi-class brain hemorrhage. Reproducing and optimizing SOTA architectures (One-Shot
-                            Learning, Adversarial Training) using DSC and HD95 metrics.</div>
-                        <div class="item-desc"><em>PyTorch, MONAI, nnUNet</em></div>
-                    </div>
-                </div>
 
-                <div class="item">
-                    <div class="item-meta">NLP</div>
-                    <div class="item-content">
-                        <div class="item-title">Aspect-based Sentiment Analysis</div>
-                        <div class="item-desc">Engineered an end-to-end ABSA pipeline for academic feedback. Integrated
-                            the FTS-OBP metric for comparison between generative (T5) and discriminative models,
-                            achieving a peak F1-score of 58.2%.</div>
-                        <div class="item-desc"><em>BiLSTM, BERT, T5</em></div>
-                        <div class="item-links">
-                            <a href="https://github.com/TuTTC/CS221.Q11-NATURAL-LANGUAGE-PROCESSING" target="_blank"><i
-                                    class="fab fa-github"></i> Code</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="item-meta">Fullstack Web</div>
-                    <div class="item-content">
-                        <div class="item-title">Jewelry Store Management</div>
-                        <div class="item-desc">Developed a comprehensive management application featuring inventory
-                            control, sales, purchasing, and revenue reporting. Designed a Role-Based Access Control
-                            (RBAC) system. Deployed using Docker.</div>
-                        <div class="item-desc"><em>React.js, Flask, MySQL, Docker</em></div>
-                        <div class="item-links">
-                            <a href="https://github.com/TuTTC/SE104-Jewelry-Store-Management-Software"
-                                target="_blank"><i class="fab fa-github"></i> Code</a>
-                        </div>
-                    </div>
-                </div>
 
             </div>
         </section>
@@ -250,7 +238,7 @@
     </main>
 
     <footer class="footer container">
-        <p>Last updated: August 2026</p>
+        <p>Last updated: November 2026</p>
     </footer>
 
     <!-- Scripts -->

@@ -101,7 +101,9 @@ p {
 .nav-links {
     list-style: none;
     display: flex;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.75rem 1.5rem;
 }
 
 .nav-links a {

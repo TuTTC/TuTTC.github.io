@@ -4,244 +4,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tran Thi Cam Tu - Medical Image Analysis</title>
-    <!-- FontAwesome for icons -->
+    <title>Tran Thi Cam Tu — Medical Image Analysis</title>
+    <meta name="description"
+        content="Tran Thi Cam Tu — AI Researcher in Medical Image Analysis, Multi-Rater Segmentation, and Cerebral Vessel Segmentation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
-    <main class="container">
-        <!-- HEADER / NAV -->
-        <nav class="navbar">
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#publications">Publications</a></li>
-                <li><a href="#projects">Projects</a></li>
-            </ul>
+    <!-- Subtle Cerebral Vasculature Backdrop SVG -->
+    <div class="vessel-backdrop" aria-hidden="true">
+        <svg viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="vessel-main"
+                d="M520 900 C515 760, 540 660, 535 540 C530 430, 560 350, 585 260 C605 185, 650 120, 740 40" />
+            <path class="vessel-branch" d="M535 540 C480 480, 410 455, 310 420 C240 395, 190 350, 140 280" />
+            <path class="vessel-branch" d="M555 410 C610 365, 680 355, 760 320" />
+            <path class="vessel-branch vessel-pulse" d="M585 260 C540 210, 480 185, 420 130 C385 95, 360 55, 345 10" />
+            <path class="vessel-fine" d="M410 455 C385 405, 395 350, 365 295" />
+            <path class="vessel-fine" d="M310 420 C265 445, 215 440, 165 470" />
+            <path class="vessel-fine" d="M635 165 C695 160, 745 180, 795 170" />
+            <path class="vessel-fine" d="M525 680 C475 645, 430 650, 385 620" />
+            <path class="vessel-fine" d="M535 610 C595 575, 645 585, 705 555" />
+            <circle class="vessel-node" cx="535" cy="540" r="3.5" />
+            <circle class="vessel-node" cx="585" cy="260" r="3.5" />
+            <circle class="vessel-node" cx="410" cy="455" r="2.5" />
+            <circle class="vessel-node" cx="555" cy="410" r="2.5" />
+        </svg>
+    </div>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="index.html" class="brand-mark">
+                <span class="brand-dot"></span>
+                <span>TuTTC</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">About</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" type="button"
+                    aria-label="Toggle Radiology Dark / Paper Light theme" title="Switch Paper / Radiology theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
         </nav>
+    </header>
 
-        <!-- PROFILE SECTION -->
+    <main class="container">
+        <!-- PROFILE / HERO SECTION -->
         <section id="about" class="profile-section">
-            <div class="profile-info">
-                <h1>Tran Thi Cam Tu</h1>
-                <p class="profile-title">Undergraduate Researcher · Medical Image Analysis</p>
-                <p>
-                    I am completing my B.Sc. in Computer Science at the University of Information Technology
-                    (UIT), VNU-HCM. I work on medical image analysis and am a member of the GenAI4E research
-                    group at AI VIETNAM.
-                </p>
-                <div class="contact-links">
-                    <a href="mailto:camtutran2608@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-                    <!-- Add once a Google Scholar profile exists:
-                    <a href="SCHOLAR_URL" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a> -->
-                    <a href="https://github.com/TuTTC" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://www.linkedin.com/in/TTCT" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                    <!-- Add once a CV PDF (without phone number) is uploaded to assets/pdf/:
-                    <a href="assets/pdf/TranThiCamTu_CV.pdf" target="_blank"><i class="fas fa-file-pdf"></i> CV</a> -->
-                </div>
-            </div>
-            <div class="profile-pic-container">
-                <img src="assets/img/profile.png" alt="Tran Thi Cam Tu" class="profile-pic">
-            </div>
-        </section>
+            <div class="profile-main">
+                <div class="profile-info">
+                    <p class="eyebrow">AI Researcher · Medical Image Analysis</p>
+                    <h1>Tran Thi Cam Tu</h1>
+                    <p class="affiliation">
+                        B.Sc. in Computer Science, University of Information Technology (UIT), VNU-HCM<br>
+                        Member, <span class="mono-inline">GenAI4E</span> Research Lab at AI VIETNAM (mentored by
+                        Tien-Huy Nguyen, UIT)
+                    </p>
+                    <p class="bio">
+                        I study how to model <strong>uncertainty and disagreement</strong> in medical image
+                        analysis—treating
+                        divergent human annotations and model predictions as structured signal rather than noise.
+                        My current work spans <em>multi-rater segmentation auditing</em> and <em>whole-brain cerebral
+                            vessel segmentation</em> from CTA/MRA.
+                    </p>
 
-        <!-- EDUCATION SECTION -->
-        <section id="education">
-            <h2>Education & Honors</h2>
-            <div class="item-list">
-                <div class="item">
-                    <div class="item-meta">2023 - 2026</div>
-                    <div class="item-content">
-                        <div class="item-title">B.Sc. in Computer Science</div>
-                        <div class="item-subtitle">University of Information Technology (UIT), VNU-HCM</div>
-                        <div class="item-desc">GPA: 3.52/4.00 (8.64/10). Graduation: November 2026.</div>
+                    <div class="interest-tags">
+                        <span class="tag">Multi-Rater Segmentation</span>
+                        <span class="tag">Annotation Uncertainty</span>
+                        <span class="tag">Cerebral Vessel Segmentation</span>
+                        <span class="tag">Multimodal Retrieval</span>
+                    </div>
+
+                    <div class="contact-links">
+                        <a href="mailto:camtutran2608@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+                        <a href="https://github.com/TuTTC" target="_blank" rel="noopener"><i class="fab fa-github"></i>
+                            GitHub</a>
+                        <a href="https://www.linkedin.com/in/TTCT" target="_blank" rel="noopener"><i
+                                class="fab fa-linkedin"></i> LinkedIn</a>
+                        <!-- Uncomment once PDF & Scholar are ready:
+                        <a href="assets/pdf/TranThiCamTu_CV.pdf" target="_blank"><i class="fas fa-file-pdf"></i> CV</a>
+                        <a href="SCHOLAR_URL" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+                        -->
                     </div>
                 </div>
 
-                <div class="item">
-                    <div class="item-meta">Certifications</div>
-                    <div class="item-content">
-                        <div class="item-desc">
-                            <ul>
-                                <li>AWS Certified Solutions Architect – Associate</li>
-                                <li>AWS Certified AI Practitioner</li>
-                                <li>AWS Certified Cloud Practitioner</li>
-                                <li>English: TOEIC 890</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="item-meta">Awards</div>
-                    <div class="item-content">
-                        <div class="item-desc">
-                            <ul>
-                                <li>Rank 22: ECCV 2026 AI City Challenge (Text-Based Person Anomaly Retrieval)</li>
-                                <li>Rank 8 of 66 (preliminary phase): ISBI 2026 RIVA Cervical Cytology Challenge</li>
-                                <li>Finalist: AI Challenge HCMC 2025 (Top 56 among 680+ teams)</li>
-                                <li>Outstanding Youth Award (“Thanh niên tiên tiến làm theo lời Bác”)</li>
-                                <li>Excellent Volunteer Award, Green Summer Campaign 2024</li>
-                            </ul>
-                        </div>
+                <div class="profile-side">
+                    <div class="profile-pic-container">
+                        <img src="assets/img/image.png" alt="Tran Thi Cam Tu" class="profile-pic">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- PUBLICATIONS SECTION -->
-        <section id="publications">
-            <h2>Publications</h2>
-            <div class="item-list">
-
-                <div class="item">
-                    <div class="item-meta">2026</div>
-                    <div class="item-content">
-                        <div class="item-title">GeoRoute: Geometry-Aware Hybrid Inference for Traffic Future-Frame
-                            Prediction</div>
-                        <div class="item-desc">Khang Minh Le, Hieu Dinh Trung Pham, Luu Thanh Danh, Nam-Tien Le, Hieu
-                            Anh Ngo, Phuong Huu Vu Tran, Son Nguyen Minh Le, Nguyen Trong Nghia, <b>Tu Tran Thi Cam</b>,
-                            Huy Minh Nhat Nguyen, Cuong Tuan Nguyen</div>
-                        <div class="item-desc"><em>arXiv preprint arXiv:2608.09493</em></div>
-                        <div class="item-links">
-                            <a href="https://arxiv.org/abs/2608.09493" target="_blank"><i class="fas fa-file-alt"></i>
-                                arXiv</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="item-meta">2026</div>
-                    <div class="item-content">
-                        <div class="item-title">Heterogeneous Vision-Language Ensemble with Disagreement-Aware Reranking
-                            for Text-Based Person Anomaly Retrieval</div>
-                        <div class="item-desc">Huu-An Vu, <b>Cam Tu Tran Thi</b>, Thanh Toan Le Ngo, Hoang Vo, Do Trung
-                            Hieu, Hieu Dinh Trung Pham, Khang Minh Le, Huy Minh Nhat Nguyen</div>
-                        <div class="item-desc"><em>arXiv preprint arXiv:2608.12843</em></div>
-                        <div class="item-links">
-                            <a href="https://arxiv.org/abs/2608.12843" target="_blank"><i class="fas fa-file-alt"></i>
-                                arXiv</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="item-meta">2026</div>
-                    <div class="item-content">
-                        <div class="item-title">LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal
-                            Interactive Video Retrieval</div>
-                        <div class="item-desc">Minh-Chi Phung, Thien-Bao Le, <b>Cam-Tu Tran-Thi</b>, Thu-Dieu
-                            Nguyen-Thi, Vu-Hung Dao</div>
-                        <div class="item-desc"><em>arXiv preprint arXiv:2603.02888</em></div>
-                        <div class="item-links">
-                            <a href="https://arxiv.org/abs/2603.02888" target="_blank"><i class="fas fa-file-alt"></i>
-                                arXiv</a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+        <!-- NEWS SECTION -->
+        <section id="news" class="content-section">
+            <h2 class="section-heading">News</h2>
+            <ul class="news-list">
+                <li>
+                    <span class="news-date">2026.12</span>
+                    <span class="news-text">Competing in the <strong>TopBrain 2026 Challenge</strong> on whole-brain
+                        cerebral vessel segmentation (CTA &amp; MRA), comparing 2.5D and 3D nnU-Net/MONAI
+                        pipelines.</span>
+                </li>
+                <li>
+                    <span class="news-date">2026.11</span>
+                    <span class="news-text">Graduated with a B.Sc. in Computer Science from UIT, VNU-HCM (GPA
+                        3.52/4.00).</span>
+                </li>
+                <li>
+                    <span class="news-date">2026.08</span>
+                    <span class="news-text">Two papers released on arXiv: <em>Heterogeneous Vision-Language
+                            Ensemble</em> (ECCV 2026 AI City Workshop, Rank 22) and <em>GeoRoute</em>.</span>
+                </li>
+                <li>
+                    <span class="news-date">2026.03</span>
+                    <span class="news-text">Joined the <strong>GenAI4E</strong> research lab at AI VIETNAM;
+                        co-authored <em>LLandMark</em> (AAAI 2026 Workshop) and placed <strong>8th/66</strong> in the
+                        ISBI 2026 RIVA preliminary phase.</span>
+                </li>
+            </ul>
         </section>
 
-        <!-- PROJECTS SECTION -->
-        <section id="projects">
-            <h2>Projects</h2>
-            <div class="item-list">
-
-                <div class="item">
-                    <div class="item-meta">Medical AI</div>
-                    <div class="item-content">
-                        <div class="item-title">Multi-Rater Medical Image Segmentation (ongoing)</div>
-                        <div class="item-desc">Independent project. Re-trained six published multi-rater methods and
-                            nnU-Net variants on one fixed split of MMIS-2024 (nasopharyngeal carcinoma, 4 raters) and
-                            analyzed which kinds of rater disagreement models can and cannot learn. Manuscript in
-                            preparation.</div>
-                        <div class="item-desc"><em>PyTorch, nnU-Net, FiLM</em></div>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="item-meta">Medical AI</div>
-                    <div class="item-content">
-                        <div class="item-title">TopBrain 2026 Challenge (ongoing)</div>
-                        <div class="item-desc">Individual entry, with guidance from a mentor. Whole-brain vessel
-                            segmentation from CTA and MRA, comparing 2.5D and 3D pipelines through error analysis.</div>
-                        <div class="item-desc"><em>PyTorch, nnU-Net, MONAI</em></div>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="item-meta">Medical AI</div>
-                    <div class="item-content">
-                        <div class="item-title">ISBI 2026: RIVA Cervical Cytology</div>
-                        <div class="item-desc">Ranked 8/66 in Preliminary Phase. Developed an ensemble Object Detection
-                            pipeline for detecting pre-cancerous cells in Pap smears. Optimized mAP@0.50:0.95 and
-                            implemented a robust WBF strategy to fuse multi-model predictions.</div>
-                        <div class="item-desc"><em>YOLO, Swin Transformer, Faster R-CNN, WBF</em></div>
-                        <div class="item-links">
-                            <a href="https://github.com/TuTTC/riva-cervical-detection" target="_blank"><i
-                                    class="fab fa-github"></i> Code</a>
+        <!-- SELECTED HIGHLIGHTS -->
+        <section id="highlights" class="content-section">
+            <div class="section-header-row">
+                <h2 class="section-heading">Selected Research</h2>
+                <a href="research.html" class="section-more">All research &amp; projects →</a>
+            </div>
+            <div class="card-list">
+                <article class="research-card">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3 class="item-title">Auditing &amp; Modeling Multi-Rater Medical Image Segmentation</h3>
+                            <span class="badge-ongoing">Manuscript in preparation</span>
                         </div>
+                        <p class="item-desc">
+                            Independent study across multi-rater benchmarks (MMIS-2024, MBH-Seg25, LIDC-IDRI),
+                            investigating evaluation bias under varying rater/sample counts and comparing lightweight
+                            rater-conditioned segmentation against dedicated multi-rater baselines.
+                        </p>
                     </div>
-                </div>
+                </article>
 
-                <div class="item">
-                    <div class="item-meta">NLP / LLMs</div>
-                    <div class="item-content">
-                        <div class="item-title">LoRA vs. PiSSA for a Vietnamese Legal SLM</div>
-                        <div class="item-desc">Led a three-person team comparing LoRA, LoRA+ and PiSSA on Qwen3-4B
-                            (Unsloth, 4-bit), evaluated with LLM judges on 144 answers (average 2.98–3.06 out of 5; no
-                            significant difference between methods).</div>
-                        <div class="item-desc"><em>Unsloth, LoRA/LoRA+/PiSSA, Qwen3-4B</em></div>
-                        <div class="item-links">
-                            <a href="https://github.com/TuTTC/LoRA-vs-PiSSA-LegalSLM" target="_blank"><i
-                                    class="fab fa-github"></i> Code</a>
+                <article class="research-card">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3 class="item-title">TopBrain 2026 Challenge: Whole-Brain Cerebral Vessel Segmentation
+                            </h3>
+                            <span class="badge-ongoing">Ongoing</span>
                         </div>
+                        <p class="item-desc">
+                            Tackling fine-grained intracranial artery and Circle of Willis segmentation across CTA and
+                            MRA modalities, comparing 2.5D and 3D nnU-Net/MONAI pipelines through topological error
+                            analysis.
+                        </p>
                     </div>
-                </div>
-
-                <div class="item">
-                    <div class="item-meta">Multi-Agent System</div>
-                    <div class="item-content">
-                        <div class="item-title">HCMAI Challenge - LLandMark</div>
-                        <div class="item-desc">Contributed the speech-recognition component (Whisper ASR) of a
-                            multi-agent multimodal video retrieval system; co-authored the resulting AAAI 2026 workshop
-                            paper. Team result: finalist, Top 56 among 680+ teams.</div>
-                        <div class="item-desc"><em>Whisper, multi-agent retrieval</em></div>
-                        <div class="item-links">
-                            <a href="https://github.com/chisphung/AIOOIA__HCMAIChallenge_2025" target="_blank"><i
-                                    class="fab fa-github"></i> Code</a>
-                        </div>
-                    </div>
-                </div>
-
-
-
+                </article>
             </div>
         </section>
-
-        <!-- SKILLS SECTION -->
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <div class="skills-list">
-                <p><span class="skill-cat">Languages & Frameworks:</span> Python, C++, PyTorch, TensorFlow, Keras,
-                    Scikit-learn, NumPy, Pandas, Flask</p>
-                <p><span class="skill-cat">Domains & Tools:</span> Machine Learning, Deep Learning, Medical Imaging
-                    (NIfTI, DICOM, nnUNet, MONAI), Prompt Engineering</p>
-                <p><span class="skill-cat">Systems & Deployment:</span> Linux, Git, CUDA, Docker</p>
-            </div>
-        </section>
-
     </main>
 
     <footer class="footer container">
-        <p>Last updated: November 2026</p>
+        <p>Tran Thi Cam Tu · Medical Image Analysis · Last updated December 2026</p>
     </footer>
 
-    <!-- Scripts -->
     <script src="assets/js/main.js"></script>
 </body>
 

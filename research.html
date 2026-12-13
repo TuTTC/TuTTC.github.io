@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research &amp; Projects — Tran Thi Cam Tu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="vessel-backdrop" aria-hidden="true">
+        <svg viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="vessel-main" d="M520 900 C515 760, 540 660, 535 540 C530 430, 560 350, 585 260 C605 185, 650 120, 740 40" />
+            <path class="vessel-branch" d="M535 540 C480 480, 410 455, 310 420 C240 395, 190 350, 140 280" />
+            <path class="vessel-branch" d="M555 410 C610 365, 680 355, 760 320" />
+            <path class="vessel-branch vessel-pulse" d="M585 260 C540 210, 480 185, 420 130 C385 95, 360 55, 345 10" />
+            <path class="vessel-fine" d="M410 455 C385 405, 395 350, 365 295" />
+            <path class="vessel-fine" d="M310 420 C265 445, 215 440, 165 470" />
+            <path class="vessel-fine" d="M635 165 C695 160, 745 180, 795 170" />
+            <circle class="vessel-node" cx="535" cy="540" r="3.5" />
+            <circle class="vessel-node" cx="585" cy="260" r="3.5" />
+            <circle class="vessel-node" cx="410" cy="455" r="2.5" />
+        </svg>
+    </div>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="index.html" class="brand-mark">
+                <span class="brand-dot"></span>
+                <span>TuTTC</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="research.html" class="active">Research</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle Radiology Dark / Paper Light theme" title="Switch Paper / Radiology theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <header class="page-intro">
+            <p class="eyebrow">Research &amp; Projects</p>
+            <h1>Research Experience</h1>
+            <p class="muted">Ongoing independent research in medical image segmentation alongside challenge and engineering work.</p>
+        </header>
+
+        <section class="content-section">
+            <h2 class="section-heading">Core Medical AI Research</h2>
+            <div class="card-list">
+
+                <article class="research-card">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3 class="item-title">Auditing &amp; Modeling Multi-Rater Medical Image Segmentation</h3>
+                            <span class="badge-ongoing">Manuscript in preparation</span>
+                        </div>
+                        <p class="item-desc">
+                            Independent project across multi-rater medical imaging benchmarks (MMIS-2024, sparse-label MBH-Seg25, and LIDC-IDRI). Investigating how diversity and agreement metrics behave under varying sample counts and rater definitions, and evaluating one-stage rater conditioning against dedicated multi-rater baselines.
+                        </p>
+                        <div class="item-meta-tags">
+                            <span>PyTorch</span><span>Probabilistic U-Net</span><span>nnU-Net</span><span>FiLM</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="research-card">
+                    <div class="card-body">
+                        <div class="card-top">
+                            <h3 class="item-title">TopBrain 2026 Challenge: Whole-Brain Cerebral Vessel Segmentation</h3>
+                            <span class="badge-ongoing">Ongoing</span>
+                        </div>
+                        <p class="item-desc">
+                            Individual entry (mentored) tackling fine-grained intracranial artery and Circle of Willis segmentation across CTA and MRA modalities, systematically comparing 2.5D and 3D segmentation pipelines through topological and boundary error analysis.
+                        </p>
+                        <div class="item-meta-tags">
+                            <span>PyTorch</span><span>nnU-Net</span><span>MONAI</span><span>CTA / MRA</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="content-section">
+            <p class="muted">Looking for competition and engineering projects (ISBI 2026 RIVA, HCMAI LLandMark, LoRA vs. PiSSA)? <a href="projects.html">View all projects →</a></p>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <p>Tran Thi Cam Tu · Medical Image Analysis · Last updated December 2026</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

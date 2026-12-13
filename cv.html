@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV &amp; Background — Tran Thi Cam Tu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="vessel-backdrop" aria-hidden="true">
+        <svg viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="vessel-main" d="M520 900 C515 760, 540 660, 535 540 C530 430, 560 350, 585 260 C605 185, 650 120, 740 40" />
+            <path class="vessel-branch" d="M535 540 C480 480, 410 455, 310 420 C240 395, 190 350, 140 280" />
+            <path class="vessel-branch" d="M555 410 C610 365, 680 355, 760 320" />
+            <path class="vessel-branch vessel-pulse" d="M585 260 C540 210, 480 185, 420 130 C385 95, 360 55, 345 10" />
+            <circle class="vessel-node" cx="535" cy="540" r="3.5" />
+            <circle class="vessel-node" cx="585" cy="260" r="3.5" />
+        </svg>
+    </div>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="index.html" class="brand-mark">
+                <span class="brand-dot"></span>
+                <span>TuTTC</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="cv.html" class="active">CV</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle Radiology Dark / Paper Light theme" title="Switch Paper / Radiology theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <header class="page-intro">
+            <p class="eyebrow">Curriculum Vitae</p>
+            <h1>Education, Honors &amp; Skills</h1>
+            <!-- Uncomment once CV PDF is added to assets/pdf/:
+            <p><a href="assets/pdf/TranThiCamTu_CV.pdf" target="_blank"><i class="fas fa-file-pdf"></i> Download PDF CV</a></p>
+            -->
+        </header>
+
+        <section class="content-section">
+            <h2 class="section-heading">Education</h2>
+            <p class="edu-entry">
+                <strong>B.Sc. in Computer Science</strong> (Aug 2023 – Nov 2026)<br>
+                University of Information Technology (UIT), VNU-HCM<br>
+                <span class="muted">GPA: 3.52/4.00 (8.64/10)</span>
+            </p>
+            <p class="edu-entry">
+                <span class="muted">Relevant coursework:</span> Deep Learning Techniques and Applications (9.9), Medical Image Processing (9.7), Image Processing (9.7), Natural Language Processing (9.5), Pattern Recognition (9.2).
+            </p>
+        </section>
+
+        <section class="content-section">
+            <div class="two-col-grid">
+                <div>
+                    <h2 class="section-heading">Honors &amp; Awards</h2>
+                    <ul class="clean-list">
+                        <li>Rank 22, ECCV 2026 AI City Challenge (Text-Based Person Anomaly Retrieval)</li>
+                        <li>Rank 8 of 66 (preliminary phase), ISBI 2026 RIVA Cervical Cytology Challenge</li>
+                        <li>Finalist (Top 56 / 680+ teams), AI Challenge HCMC 2025</li>
+                        <li>Outstanding Youth Award (“Thanh niên tiên tiến làm theo lời Bác”)</li>
+                        <li>Excellent Volunteer Award, Green Summer Campaign 2024</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="section-heading">Certifications &amp; Languages</h2>
+                    <ul class="clean-list">
+                        <li>AWS Certified Solutions Architect – Associate</li>
+                        <li>AWS Certified AI Practitioner</li>
+                        <li>AWS Certified Cloud Practitioner</li>
+                        <li>English: TOEIC 890 · Vietnamese (Native)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-heading">Technical Skills</h2>
+            <p class="skills-compact">
+                <strong>Deep Learning &amp; Medical Imaging:</strong> PyTorch, TensorFlow, JAX, MONAI, nnU-Net, SimpleITK, nibabel, DICOM, NIfTI<br>
+                <strong>Programming &amp; Data:</strong> Python, C++, SQL, JavaScript, NumPy, Pandas, Scikit-learn<br>
+                <strong>Systems &amp; Infrastructure:</strong> Linux, Docker, Git, CUDA, Weights &amp; Biases, Modal Cloud, Vast.ai
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <p>Tran Thi Cam Tu · Medical Image Analysis · Last updated December 2026</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

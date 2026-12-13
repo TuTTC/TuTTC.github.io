@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Tran Thi Cam Tu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="vessel-backdrop" aria-hidden="true">
+        <svg viewBox="0 0 800 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path class="vessel-main" d="M520 900 C515 760, 540 660, 535 540 C530 430, 560 350, 585 260 C605 185, 650 120, 740 40" />
+            <path class="vessel-branch" d="M535 540 C480 480, 410 455, 310 420 C240 395, 190 350, 140 280" />
+            <path class="vessel-branch" d="M555 410 C610 365, 680 355, 760 320" />
+            <path class="vessel-branch vessel-pulse" d="M585 260 C540 210, 480 185, 420 130 C385 95, 360 55, 345 10" />
+            <circle class="vessel-node" cx="535" cy="540" r="3.5" />
+            <circle class="vessel-node" cx="585" cy="260" r="3.5" />
+        </svg>
+    </div>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="index.html" class="brand-mark">
+                <span class="brand-dot"></span>
+                <span>TuTTC</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="publications.html">Publications</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle Radiology Dark / Paper Light theme" title="Switch Paper / Radiology theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <header class="page-intro">
+            <p class="eyebrow">Projects</p>
+            <h1>Competitions &amp; Engineering Projects</h1>
+            <p class="muted">Applied deep learning, medical detection, multimodal retrieval, and LLM fine-tuning projects.</p>
+        </header>
+
+        <section class="content-section">
+            <div class="compact-list">
+                <div class="compact-item">
+                    <div class="compact-meta">Medical AI · 2026</div>
+                    <div class="compact-body">
+                        <div class="item-title">ISBI 2026: RIVA Cervical Cytology Object Detection</div>
+                        <p class="item-desc">Ranked <strong>8th of 66</strong> in the preliminary phase. Developed an ensemble object detection pipeline for detecting pre-cancerous cells in Pap smears, optimizing mAP@0.50:0.95 and fusing YOLO, Swin Transformer, and Faster R-CNN predictions via Weighted Boxes Fusion (WBF).</p>
+                        <div class="item-meta-tags">
+                            <span>YOLO</span><span>Swin Transformer</span><span>Faster R-CNN</span><span>WBF</span>
+                        </div>
+                        <div class="item-links">
+                            <a href="https://github.com/TuTTC/riva-cervical-detection" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compact-item">
+                    <div class="compact-meta">Multi-Agent · 2025–2026</div>
+                    <div class="compact-body">
+                        <div class="item-title">HCMAI Challenge — LLandMark Video Retrieval</div>
+                        <p class="item-desc">Contributed the speech-recognition component (Whisper ASR) of a multi-agent multimodal video retrieval system and co-authored the resulting AAAI 2026 workshop paper. Team result: Finalist, Top 56 among 680+ teams.</p>
+                        <div class="item-meta-tags">
+                            <span>Whisper ASR</span><span>Multi-Agent Retrieval</span>
+                        </div>
+                        <div class="item-links">
+                            <a href="https://github.com/chisphung/AIOOIA__HCMAIChallenge_2025" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compact-item">
+                    <div class="compact-meta">NLP / LLMs · 2026</div>
+                    <div class="compact-body">
+                        <div class="item-title">LoRA vs. PiSSA for a Vietnamese Legal SLM</div>
+                        <p class="item-desc">Led a three-person team comparing LoRA, LoRA+, and PiSSA on Qwen3-4B (Unsloth, 4-bit), evaluated with LLM judges across 144 legal Q&amp;A responses (average 2.98–3.06 out of 5; no significant difference between methods).</p>
+                        <div class="item-meta-tags">
+                            <span>Unsloth</span><span>LoRA / LoRA+ / PiSSA</span><span>Qwen3-4B</span>
+                        </div>
+                        <div class="item-links">
+                            <a href="https://github.com/TuTTC/LoRA-vs-PiSSA-LegalSLM" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compact-item">
+                    <div class="compact-meta">Medical AI · Thesis</div>
+                    <div class="compact-body">
+                        <div class="item-title">Brain Hemorrhage Segmentation</div>
+                        <p class="item-desc">Undergraduate Thesis. Developing a segmentation framework for 3D multi-class brain hemorrhage. Reproducing and optimizing SOTA architectures (One-Shot Learning, Adversarial Training) using DSC and HD95 metrics.</p>
+                        <div class="item-meta-tags">
+                            <span>PyTorch</span><span>MONAI</span><span>nnU-Net</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compact-item">
+                    <div class="compact-meta">NLP</div>
+                    <div class="compact-body">
+                        <div class="item-title">Aspect-based Sentiment Analysis</div>
+                        <p class="item-desc">Engineered an end-to-end ABSA pipeline for academic feedback. Integrated the FTS-OBP metric for comparison between generative (T5) and discriminative models, achieving a peak F1-score of 58.2%.</p>
+                        <div class="item-meta-tags">
+                            <span>BiLSTM</span><span>BERT</span><span>T5</span>
+                        </div>
+                        <div class="item-links">
+                            <a href="https://github.com/TuTTC/CS221.Q11-NATURAL-LANGUAGE-PROCESSING" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="compact-item">
+                    <div class="compact-meta">Fullstack Web</div>
+                    <div class="compact-body">
+                        <div class="item-title">Jewelry Store Management</div>
+                        <p class="item-desc">Developed a comprehensive management application featuring inventory control, sales, purchasing, and revenue reporting. Designed a Role-Based Access Control (RBAC) system and deployed using Docker.</p>
+                        <div class="item-meta-tags">
+                            <span>React.js</span><span>Flask</span><span>MySQL</span><span>Docker</span>
+                        </div>
+                        <div class="item-links">
+                            <a href="https://github.com/TuTTC/SE104-Jewelry-Store-Management-Software" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <p>Tran Thi Cam Tu · Medical Image Analysis · Last updated December 2026</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
